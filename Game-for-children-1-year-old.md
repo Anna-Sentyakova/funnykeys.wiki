@@ -2,7 +2,7 @@
 
 Every child is very interested to work with computer like parents.
 
-# Descriotion
+# Description
 
 Every letter on the keyboard matches to several pictures with things whose names begin with this letter. Child presses on the key and sees some picture (there is no sounds in the application, so parents should talk with baby in the process of game).
 
